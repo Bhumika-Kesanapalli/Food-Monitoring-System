@@ -1,0 +1,16 @@
+# Enforce consistent line endings and mark binary files
+* text=auto eol=lf
+
+# Mark common binaries so git won't try to normalize them
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.tar.gz binary
+*.whl binary
+*.pyc binary
+
+# Treat everything under the virtualenv as binary (prevents pointless diffs and line-ending normalization)
+backend/venv311/** binary
